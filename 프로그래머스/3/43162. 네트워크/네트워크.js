@@ -19,26 +19,12 @@ function solution(n, computers) {
     
     function DFS(v){
         let adjs = computers[v];
-//         let send = true;
-        
-//         for(let index in adjs){
-//             if(adjs[index] === 1 && check[index] === 0){
-//                 send = false;
-//             }
-//         }
-        
-//         if(send){
-            
-//             return 
-//         }
-//         else{
-            for(let i in adjs){
-                if(adjs[i] === 1 && check[i] === 0){
-                    check[i] = 1;
-                    DFS(i);
-                }
+        for(let i in adjs){
+            if(adjs[i] === 1 && check[i] === 0){
+                check[i] = 1;
+                DFS(i);
             }
-        // }
+        }
     }
     return answer;
 }
